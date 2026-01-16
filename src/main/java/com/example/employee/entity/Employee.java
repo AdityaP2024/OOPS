@@ -25,7 +25,9 @@ public class Employee {
     @Column(nullable = false, unique = true)
     private String email;
 
-    private String department;
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "department_id")
+    private Department department;
 
     private Double salary;
 }

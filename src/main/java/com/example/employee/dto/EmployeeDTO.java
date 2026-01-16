@@ -23,7 +23,9 @@ public class EmployeeDTO {
     @Email(message = "Invalid email format")
     private String email;
 
-    private String department;
+    private Long departmentId;
+
+    private String departmentName;
 
     private Double salary;
 }
